@@ -1,0 +1,24 @@
+{
+  "pageId": "product-detail-page",
+  "layouts": [
+    {
+      "type": "layout",
+      "placement": "main-content",
+      "children": [
+        { "type": "Breadcrumbs", "props": { "paths": ["Home", "Clothing", "Summer T-Shirt"] } },
+        { "type": "ProductTitle", "props": { "title": "Premium Summer T-Shirt" } },
+        { "type": "ProductImageHero", "props": {} },
+        { "type": "ProductImageThumbnails", "props": {} },
+        {
+          "type": "layout",
+          "placement": "pdp-actions",
+          "children": [
+            { "type": "Chip", "props": { "label": "New Arrival", "variant": "filled", "color": "primary" } },
+            { "type": "Chip", "props": { "label": "Eco-Friendly", "variant": "outlined", "color": "success" } },
+            { "type": "Button", "props": { "label": "Add to Bag", "variant": "primary", "size": "large" } }
+          ]
+        }
+      ]
+    }
+  ]
+}

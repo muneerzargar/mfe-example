@@ -1,0 +1,117 @@
+.chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 32px;
+  border-radius: var(--radius-full, 16px);
+  padding: 0 var(--spacing-3);
+  white-space: nowrap;
+  font-size: var(--font-size-sm);
+  font-family: inherit;
+  transition: all 0.2s ease-in-out;
+  box-sizing: border-box;
+}
+
+.clickable {
+  cursor: pointer;
+}
+
+.clickable:hover {
+  filter: brightness(1.1);
+  transform: translateY(-1px);
+}
+
+.clickable:active {
+  transform: translateY(0);
+}
+
+.label {
+  padding-left: 2px;
+  padding-right: 2px;
+  user-select: none;
+}
+
+.icon {
+  margin-right: 6px;
+  margin-left: -4px;
+  display: flex;
+  align-items: center;
+}
+
+.deleteIcon {
+  margin-left: 6px;
+  margin-right: -6px;
+  font-size: 1.25rem;
+  line-height: 1;
+  cursor: pointer;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  transition: opacity 0.2s, background-color 0.2s;
+  opacity: 0.7;
+}
+
+.deleteIcon:hover {
+  opacity: 1;
+  background-color: var(--color-border);
+}
+
+/* Colors - Filled */
+.variant-filled.color-default {
+  background-color: var(--color-primary, #111827);
+  color: var(--color-background, #ffffff); 
+  border: 1px solid var(--color-primary, transparent);
+}
+
+.variant-filled.color-primary {
+  background-color: var(--color-primary, #3b82f6);
+  color: var(--color-background, #ffffff);
+}
+
+.variant-filled.color-success {
+  background-color: var(--color-success-bg, #bbf7d0);
+  color: var(--color-success, #166534);
+}
+
+.variant-filled.color-warning {
+  background-color: var(--color-warning-bg, #fef08a);
+  color: var(--color-warning, #854d0e);
+}
+
+.variant-filled.color-error {
+  background-color: var(--color-error-bg, #fecaca);
+  color: var(--color-error, #991b1b);
+}
+
+/* Colors - Outlined */
+.variant-outlined {
+  background-color: transparent;
+}
+
+.variant-outlined.color-default {
+  border: 1px solid var(--color-text-main, #ffffff);
+  color: var(--color-text-main, #ffffff);
+}
+
+.variant-outlined.color-primary {
+  border: 1px solid var(--color-primary, #3b82f6);
+  color: var(--color-primary, #3b82f6);
+}
+
+.variant-outlined.color-success {
+  border: 1px solid var(--color-success, #10b981);
+  color: var(--color-success, #10b981);
+}
+
+.variant-outlined.color-warning {
+  border: 1px solid var(--color-warning, #f59e0b);
+  color: var(--color-warning, #f59e0b);
+}
+
+.variant-outlined.color-error {
+  border: 1px solid var(--color-error, #ef4444);
+  color: var(--color-error, #ef4444);
+}

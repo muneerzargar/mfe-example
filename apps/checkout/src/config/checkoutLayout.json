@@ -1,0 +1,21 @@
+{
+  "pageId": "checkout-page",
+  "layouts": [
+    {
+      "type": "layout",
+      "placement": "main-content",
+      "children": [
+        { "type": "Breadcrumbs", "props": { "paths": ["Home", "Cart", "Checkout"] } },
+        { "type": "ProductTitle", "props": { "title": "Secure Checkout" } },
+        {
+          "type": "layout",
+          "placement": "checkout-summary",
+          "children": [
+            { "type": "Chip", "props": { "label": "Free Shipping Applied", "variant": "filled", "color": "success" } },
+            { "type": "Button", "props": { "label": "Complete Purchase", "variant": "primary", "size": "large", "fullWidth": true } }
+          ]
+        }
+      ]
+    }
+  ]
+}

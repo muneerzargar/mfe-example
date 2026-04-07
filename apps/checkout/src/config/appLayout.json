@@ -1,0 +1,39 @@
+[
+  {
+    "type": "Header",
+    "props": {
+      "brandName": "MultiBrand Hub",
+      "navItems": [
+        {
+          "label": "Brands",
+          "children": [
+            {
+              "label": "Brand A",
+              "children": [
+                { "label": "Men's Collection", "url": "/brand-a/men" },
+                { "label": "Women's Collection", "url": "/brand-a/women" }
+              ]
+            },
+            {
+              "label": "Brand B",
+              "children": [
+                { "label": "Kids", "url": "/brand-b/kids" },
+                { "label": "Accessories", "url": "/brand-b/accessories" }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "RouterOutlet",
+    "props": {}
+  },
+  {
+    "type": "Footer",
+    "props": {
+      "copyright": "2026 MultiBrand Hub Inc"
+    }
+  }
+]

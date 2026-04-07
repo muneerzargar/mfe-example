@@ -1,0 +1,85 @@
+{
+  "pageId": "product-detail-page",
+  "layouts": [
+    {
+      "type": "layout",
+      "placement": "header",
+      "children": [
+        {
+          "type": "Breadcrumbs",
+          "props": {
+            "paths": ["Home", "Electronics", "Headphones"]
+          }
+        }
+      ]
+    },
+    {
+      "type": "layout",
+      "placement": "page-body",
+      "children": [
+        {
+          "type": "layout",
+          "placement": "sidebar",
+          "children": [
+            {
+              "type": "ProductImageThumbnails"
+            }
+          ]
+        },
+        {
+          "type": "layout",
+          "placement": "main-content",
+          "children": [
+            {
+              "type": "ProductImageHero",
+              "props": {}
+            }
+          ]
+        },
+        {
+          "type": "layout",
+          "placement": "details-column",
+          "children": [
+            {
+              "type": "ProductTitle",
+              "props": {
+                "title": "Zenith Noise-Cancelling Headphones"
+              }
+            },
+            {
+              "type": "layout",
+              "placement": "actionsRow",
+              "children": [
+                {
+                  "type": "Chip",
+                  "props": {
+                    "label": "Best Seller",
+                    "color": "success",
+                    "variant": "filled"
+                  }
+                },
+                {
+                  "type": "Chip",
+                  "props": {
+                    "label": "-20% Off",
+                    "color": "error",
+                    "variant": "filled"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "Button",
+              "props": {
+                "label": "Add to Cart",
+                "variant": "primary",
+                "fullWidth": true,
+                "size": "large"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

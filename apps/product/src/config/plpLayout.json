@@ -1,0 +1,53 @@
+{
+  "pageId": "product-listing-page",
+  "layouts": [
+    {
+      "type": "layout",
+      "placement": "header",
+      "children": [
+        {
+          "type": "Breadcrumbs",
+          "props": {
+            "paths": ["Home", "Explore All"]
+          }
+        }
+      ]
+    },
+    {
+      "type": "layout",
+      "placement": "page-body",
+      "children": [
+        {
+          "type": "layout",
+          "placement": "sidebar",
+          "children": [
+            { "type": "ProductTitle", "props": { "title": "Filters" } },
+            { "type": "Chip", "props": { "label": "Brand A", "variant": "outlined", "color": "default" } },
+            { "type": "Chip", "props": { "label": "Brand B", "variant": "outlined", "color": "default" } },
+            { "type": "Chip", "props": { "label": "Electronics", "variant": "filled", "color": "primary" } },
+            { "type": "Chip", "props": { "label": "Apparel", "variant": "filled", "color": "success" } },
+            { "type": "Chip", "props": { "label": "Sale", "variant": "filled", "color": "error" } }
+          ]
+        },
+        {
+          "type": "layout",
+          "placement": "main-content",
+          "children": [
+            { "type": "ProductTitle", "props": { "title": "Featured Collection" } },
+            { "type": "ProductImageHero", "props": {} },
+            { "type": "ProductImageThumbnails", "props": {} },
+            {
+              "type": "layout",
+              "placement": "actions",
+              "children": [
+                { "type": "Button", "props": { "label": "View Details", "variant": "primary" } },
+                { "type": "Button", "props": { "label": "Add to Cart", "variant": "outline" } }
+              ]
+            },
+            { "type": "MobileDrawer", "props": { "buttonLabel": "Quick View Settings" } }
+          ]
+        }
+      ]
+    }
+  ]
+}

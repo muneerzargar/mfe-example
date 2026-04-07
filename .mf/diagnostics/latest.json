@@ -1,0 +1,10 @@
+{
+  "latestErrorEvent": {
+    "code": "TYPE-001",
+    "message": "Failed to generate type declaration. Execute the below cmd to reproduce and fix the error. #TYPE-001\nargs: {\"cmd\":\"npx tsc --project /Users/muneerzargar/Workspace/Projects/multi-brand/node_modules/.federation/tsconfig.2805e905a801e1ba63a9a228851aa61d.json\"}\nView the docs to see how to solve: https://module-federation.io/guide/troubleshooting/type#type-001",
+    "args": {
+      "cmd": "npx tsc --project /Users/muneerzargar/Workspace/Projects/multi-brand/node_modules/.federation/tsconfig.2805e905a801e1ba63a9a228851aa61d.json"
+    },
+    "timestamp": 1775394585028
+  }
+}

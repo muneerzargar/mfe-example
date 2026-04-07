@@ -1,0 +1,73 @@
+/* Semantic Layout Zones */
+
+.layout-placement-default {
+  display: block;
+  width: 100%;
+}
+
+.layout-placement-header {
+  display: block;
+  width: 100%;
+  padding-bottom: 2rem;
+}
+
+/* Container for the 3 columns */
+.layout-placement-page-body {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 2rem;
+  width: 100%;
+}
+
+/* 1. The Left Column (Thumbnails, Filters) */
+.layout-placement-sidebar {
+  flex: 0 0 10%;
+  min-width: 80px;
+}
+
+/* 2. The Middle Column (Main Image, Feed) */
+.layout-placement-main-content {
+  flex: 1 1 50%;
+}
+
+/* 3. The Right Column (Details, Cart Actions) */
+.layout-placement-details-column {
+  flex: 0 0 35%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Internal Layouts */
+.layout-placement-actionsRow {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* 📱 Responsive Mobile Stack */
+@media (max-width: 900px) {
+  .layout-placement-page-body {
+    flex-direction: column;
+  }
+
+  .layout-placement-sidebar,
+  .layout-placement-main-content,
+  .layout-placement-details-column {
+    flex: 1 1 100%;
+    width: 100%;
+  }
+
+  .layout-placement-sidebar {
+    order: 2; 
+    flex-direction: row;
+  }
+  .layout-placement-main-content {
+    order: 1; 
+  }
+  .layout-placement-details-column {
+    order: 3; 
+  }
+}

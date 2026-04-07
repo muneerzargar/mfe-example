@@ -1,0 +1,26 @@
+
+
+/* We do NOT import brand files here. They are imported dynamically in main.tsx or ThemeProvider */
+
+:root {
+  line-height: 1.5;
+  font-weight: 400;
+  font-family: var(--font-family-base, system-ui);
+  /* The color-scheme should adjust based on the loaded brand, this is a fallback */
+  color-scheme: light dark;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--color-background);
+  color: var(--color-text-main);
+  display: flex;
+  place-items: center;
+  overflow-x: hidden;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+#root {
+  width: 100%;
+}

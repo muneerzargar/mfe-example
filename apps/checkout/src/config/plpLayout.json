@@ -1,0 +1,55 @@
+{
+  "pageId": "product-listing-page",
+  "layouts": [
+    {
+      "type": "layout",
+      "placement": "header",
+      "children": [
+        {
+          "type": "Breadcrumbs",
+          "props": {
+            "paths": ["Home", "Electronics"]
+          }
+        }
+      ]
+    },
+    {
+      "type": "layout",
+      "placement": "page-body",
+      "children": [
+        {
+          "type": "layout",
+          "placement": "sidebar",
+          "children": [
+            {
+              "type": "Chip",
+              "props": { "label": "Brand A", "variant": "outline", "color": "default" }
+            },
+            {
+              "type": "Chip",
+              "props": { "label": "Brand B", "variant": "outline", "color": "default" }
+            }
+          ]
+        },
+        {
+          "type": "layout",
+          "placement": "main-content",
+          "children": [
+            {
+              "type": "ProductTitle",
+              "props": { "title": "Electronics — All Products" }
+            },
+            {
+              "type": "Button",
+              "props": {
+                "label": "Sort & Filter",
+                "variant": "outline",
+                "size": "medium"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

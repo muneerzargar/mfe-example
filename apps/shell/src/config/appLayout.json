@@ -1,0 +1,23 @@
+[
+  {
+    "type": "Header",
+    "props": {
+      "brandName": "MultiBrand Hub",
+      "navItems": [
+        { "label": "Home", "url": "/" },
+        { "label": "All Products", "url": "/pdp/dynamic-1" },
+        { "label": "Checkout", "url": "/checkout" }
+      ]
+    }
+  },
+  {
+    "type": "RouterOutlet",
+    "props": {}
+  },
+  {
+    "type": "Footer",
+    "props": {
+      "copyright": "2026 MultiBrand Hub Inc"
+    }
+  }
+]

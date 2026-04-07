@@ -1,0 +1,56 @@
+{
+  "pageId": "checkout-page",
+  "layouts": [
+    {
+      "type": "layout",
+      "placement": "header",
+      "children": [
+        {
+          "type": "Breadcrumbs",
+          "props": {
+            "paths": ["Cart", "Checkout", "Confirmation"]
+          }
+        }
+      ]
+    },
+    {
+      "type": "layout",
+      "placement": "page-body",
+      "children": [
+        {
+          "type": "layout",
+          "placement": "main-content",
+          "children": [
+            {
+              "type": "ProductTitle",
+              "props": { "title": "Order Summary" }
+            },
+            {
+              "type": "ProductImageHero",
+              "props": {}
+            }
+          ]
+        },
+        {
+          "type": "layout",
+          "placement": "details-column",
+          "children": [
+            {
+              "type": "Chip",
+              "props": { "label": "Free Shipping", "variant": "filled", "color": "success" }
+            },
+            {
+              "type": "Button",
+              "props": {
+                "label": "Place Order",
+                "variant": "primary",
+                "fullWidth": true,
+                "size": "large"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

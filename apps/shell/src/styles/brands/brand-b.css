@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+:root[data-brand="brand-b"] {
+  /* Brand B specific colors */
+  --color-primary: #e11d48;
+  --color-secondary: #be123c;
+  --color-background: #fff1f2;
+  --color-surface: #ffffff;
+  --color-border: #fecdd3;
+  
+  --color-text-main: #1f2937;
+  --color-text-muted: #6b7280;
+  
+  /* Status Colors */
+  --color-success: #059669;
+  --color-success-bg: #d1fae5;
+  --color-warning: #d97706;
+  --color-warning-bg: #fef3c7;
+  --color-error: #dc2626;
+  --color-error-bg: #fee2e2;
+
+  /* Typography */
+  --font-family-base: 'Roboto', system-ui, sans-serif;
+}
